@@ -1,11 +1,7 @@
-const readings = [
-  { name: "Monstera", moisture: 22 },
-  { name: "Snake Plant", moisture: 15 },
-  { name: "Pothos", moisture: 64 },
-];
+console.log("PlantPal is growing!");
 
-function needsWater(list) {
-  return list.filter((p) => p.moisture < 30);
-}
+const plants = ["Monstera", "Snake Plant", "Pothos"];
 
-console.log("Water these:", needsWater(readings).map((p) => p.name));
+plants.forEach((plant, index) => {
+  console.log(`${index + 1}. ${plant}`);
+});
